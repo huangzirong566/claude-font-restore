@@ -14,7 +14,7 @@
 
 ## The problem
 
-In early 2025, Claude.ai shipped a major UI update that replaced its original fonts — **Tiempos Text** (body) and **Styrene B** (UI) — with generic system fonts. If you've been using Claude for a while, you probably noticed: the reading experience got noticeably worse. Text feels cramped. Long conversations are harder to read. The interface lost its personality.
+In April 2026, Claude.ai shipped a major UI update that replaced its original fonts — **Tiempos Text** (body) and **Styrene B** (UI) — with generic system fonts. If you've been using Claude for a while, you probably noticed: the reading experience got noticeably worse. Text feels cramped. Long conversations are harder to read. The interface lost its personality.
 
 You're not imagining it.
 
