@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Claude Font Restore</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <div class="container">
+    <header class="header">
+      <div class="logo">T</div>
+      <div class="title-block">
+        <h1 class="title">Claude Font Restore</h1>
+        <p class="subtitle">Restores original typography on Claude.ai</p>
+      </div>
+    </header>
+
+    <div class="toggle-row">
+      <div class="toggle-info">
+        <span class="toggle-label" id="toggle-label">Enabled</span>
+        <span class="toggle-desc">Apply custom fonts on claude.ai</span>
+      </div>
+      <label class="switch" aria-label="Toggle font restore">
+        <input type="checkbox" id="toggle" checked />
+        <span class="slider"></span>
+      </label>
+    </div>
+
+    <div class="font-info">
+      <div class="font-row">
+        <span class="font-tag body">Body</span>
+        <span class="font-name">Crimson Pro</span>
+        <span class="font-note">→ Tiempos Text</span>
+      </div>
+      <div class="font-row">
+        <span class="font-tag ui">UI</span>
+        <span class="font-name">DM Sans</span>
+        <span class="font-note">→ Styrene B</span>
+      </div>
+      <div class="font-row">
+        <span class="font-tag cjk">CJK</span>
+        <span class="font-name">Noto Serif SC</span>
+        <span class="font-note">→ 中文补全</span>
+      </div>
+    </div>
+
+    <footer class="footer">
+      <a href="https://github.com/huangzirong566/claude-font-restore" target="_blank" id="github-link">
+        View on GitHub →
+      </a>
+    </footer>
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>
